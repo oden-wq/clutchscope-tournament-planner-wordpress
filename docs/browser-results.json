@@ -10,9 +10,10 @@
     "keyboard Enter",
     "mobile 390px no overflow",
     "light desktop and dark mobile screenshots",
-    "reload resets state"
+    "reload resets state",
+    "readonly result field prevents WordPress emoji network requests"
   ],
   "externalRequests": [],
   "pageErrors": [],
-  "localBlobDownloads": []
+  "version": "1.0.1"
 }

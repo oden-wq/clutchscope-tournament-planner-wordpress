@@ -1,4 +1,4 @@
-## ClutchScope Tournament Planner 1.0.0
+## ClutchScope Tournament Planner 1.0.1
 
 Generate round-robin pairings for 2–32 teams, with byes and an optional reversed second leg.
 
@@ -13,4 +13,4 @@ Related project: [ClutchScope — esports news and tournament coverage](https://
 
 This is a GitHub release, **not** an approved WordPress.org directory listing.
 
-SHA256: `80f15fdd81a8a08d8d29cee99de41a4d11c157662a49ad703e9cd11800e45824`
+SHA256: `fa6b5f0f3d445bfb484c19f99ac03dd5c5178323c836f911a3e726e381981208`

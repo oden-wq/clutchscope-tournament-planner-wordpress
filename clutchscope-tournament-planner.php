@@ -3,7 +3,7 @@
  * Plugin Name: ClutchScope Tournament Planner
  * Plugin URI: https://github.com/oden-wq/clutchscope-tournament-planner-wordpress
  * Description: Generate round-robin pairings for 2–32 teams, with byes and an optional reversed second leg.
- * Version: 1.0.0
+ * Version: 1.0.1
  * Requires at least: 6.5
  * Requires PHP: 7.4
  * Author: WebFinance
@@ -21,8 +21,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 /** Register the local widget assets. */
 function cstp_register_assets() {
-	wp_register_style( 'clutchscope-tournament-planner', plugins_url( 'assets/widget.css', __FILE__ ), array(), '1.0.0' );
-	wp_register_script( 'clutchscope-tournament-planner', plugins_url( 'assets/widget.js', __FILE__ ), array(), '1.0.0', true );
+	wp_register_style( 'clutchscope-tournament-planner', plugins_url( 'assets/widget.css', __FILE__ ), array(), '1.0.1' );
+	wp_register_script( 'clutchscope-tournament-planner', plugins_url( 'assets/widget.js', __FILE__ ), array(), '1.0.1', true );
 }
 add_action( 'wp_enqueue_scripts', 'cstp_register_assets' );
 
@@ -50,7 +50,7 @@ function cstp_render( $atts = array() ) {
 	);
 	ob_start();
 	?>
-<section class="wfp-tool cstp-tool" aria-label="<?php echo esc_attr__( 'ClutchScope Tournament Planner', 'clutchscope-tournament-planner' ); ?>" data-messages="<?php echo esc_attr( wp_json_encode( $messages ) ); ?>">
+<section class="wfp-tool wp-exclude-emoji cstp-tool" aria-label="<?php echo esc_attr__( 'ClutchScope Tournament Planner', 'clutchscope-tournament-planner' ); ?>" data-messages="<?php echo esc_attr( wp_json_encode( $messages ) ); ?>">
 <h3><?php esc_html_e( 'ClutchScope Tournament Planner', 'clutchscope-tournament-planner' ); ?></h3>
 <p><?php esc_html_e( 'Pairings only: no venues, start times, rankings or balanced home/away runs. A and B identify pairings rather than home and away. Use 2–32 unique team names.', 'clutchscope-tournament-planner' ); ?></p>
 <form>
@@ -61,8 +61,8 @@ West Squad</textarea></label>
 <label class="wfp-wide wfp-check"><input type="checkbox" data-field="double"><span><?php esc_html_e( 'Add a reversed second leg', 'clutchscope-tournament-planner' ); ?></span></label>
 <div class="wfp-wide wfp-actions"><button type="submit"><?php esc_html_e( 'Calculate', 'clutchscope-tournament-planner' ); ?></button><button type="button" data-action="download" disabled><?php esc_html_e( 'Download result', 'clutchscope-tournament-planner' ); ?></button></div>
 </form>
-<p class="wfp-error" role="alert" data-error></p>
-<div class="wfp-result"><p role="status" aria-live="polite" data-status><?php esc_html_e( 'Enter your values, then select Calculate.', 'clutchscope-tournament-planner' ); ?></p><pre data-result tabindex="0" hidden></pre></div>
+<p class="wfp-error wp-exclude-emoji" role="alert" data-error></p>
+<div class="wfp-result"><p class="wp-exclude-emoji" role="status" aria-live="polite" data-status><?php esc_html_e( 'Enter your values, then select Calculate.', 'clutchscope-tournament-planner' ); ?></p><textarea class="wp-exclude-emoji" data-result readonly aria-label="<?php echo esc_attr__( 'Calculated result', 'clutchscope-tournament-planner' ); ?>" hidden></textarea></div>
 <noscript><p><?php esc_html_e( 'JavaScript is needed for this local calculator. No inputs are sent to a server.', 'clutchscope-tournament-planner' ); ?></p></noscript>
 <?php if ( in_array( strtolower( $atts['show_link'] ), array( 'yes', 'true', '1' ), true ) ) : ?>
 <p><a href="https://clutchscope.com/"><?php esc_html_e( 'ClutchScope — esports news and tournament coverage', 'clutchscope-tournament-planner' ); ?></a></p>

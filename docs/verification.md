@@ -10,8 +10,10 @@
 - Browser fallback used because managed OpenClaw browser tool was unavailable in the worker. **Not** reported as managed-browser or cross-browser testing.
 - GitHub release is separate from WordPress.org directory review. No directory submission/approval claimed here.
 
-Release ZIP SHA256: `80f15fdd81a8a08d8d29cee99de41a4d11c157662a49ad703e9cd11800e45824`.
+Release ZIP SHA256: `fa6b5f0f3d445bfb484c19f99ac03dd5c5178323c836f911a3e726e381981208`.
 
 Tournament property checks for 2–13 teams: each pair exactly once, each team exactly once per round including byes; reversed double leg tested. Duplicate names rejected, HTML-like names displayed as text.
 
 Uninstall/deactivation and reinstall of the same ZIP succeeded; Plugin Check was rerun after reinstall and again reported no errors.
+
+Version 1.0.1: rebuilt and reinstalled exact ZIP after changing output to readonly textarea values. Emoji/flag/HTML-like visitor text tested; no WordPress emoji image fetches or other external requests. All functional/browser checks repeated successfully. Result height adapts to viewport changes.
