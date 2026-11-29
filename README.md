@@ -31,6 +31,8 @@ Pairings only: no venues, start times, rankings or balanced home/away runs. A an
 
 ## Preview
 
+[Watch the short recorded WordPress demonstration (MP4)](https://github.com/oden-wq/clutchscope-tournament-planner-wordpress/releases/download/v1.0.1/demo.mp4). It shows real input changes, calculation and light/dark mode.
+
 ![Desktop calculator](docs/desktop-light.png)
 
 ![Mobile calculator in dark mode](docs/mobile-dark.png)

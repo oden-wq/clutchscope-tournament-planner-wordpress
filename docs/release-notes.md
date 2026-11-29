@@ -14,3 +14,5 @@ Related project: [ClutchScope — esports news and tournament coverage](https://
 This is a GitHub release, **not** an approved WordPress.org directory listing.
 
 SHA256: `fa6b5f0f3d445bfb484c19f99ac03dd5c5178323c836f911a3e726e381981208`
+
+[Watch the recorded WordPress demo (MP4)](https://github.com/oden-wq/clutchscope-tournament-planner-wordpress/releases/download/v1.0.1/demo.mp4).
