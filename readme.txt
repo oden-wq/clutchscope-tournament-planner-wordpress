@@ -1,10 +1,10 @@
 === ClutchScope Tournament Planner ===
-Contributors: oden-wq
+Contributors: odenwebfinance
 Tags: calculator, planning, shortcode
 Requires at least: 6.5
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.2
+Stable tag: 1.0.3
 License: MIT
 License URI: https://opensource.org/license/mit/
 
@@ -47,6 +47,9 @@ No. It is a standalone planning tool, not a connection to a private backend.
 2. Mobile layout in a dark theme.
 
 == Changelog ==
+
+= 1.0.3 =
+* Tested with WordPress 7.2; corrected WordPress contributor username.
 
 = 1.0.2 =
 * Use distinctive product prefixes to prevent conflicts with other plugins.

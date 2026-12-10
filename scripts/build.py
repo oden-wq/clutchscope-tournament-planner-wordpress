@@ -1,7 +1,7 @@
 from pathlib import Path
 from zipfile import ZipFile, ZIP_DEFLATED, ZipInfo
 root = Path(__file__).resolve().parents[1]
-out = root / 'dist/clutchscope-tournament-planner-1.0.2.zip'
+out = root / 'dist/clutchscope-tournament-planner-1.0.3.zip'
 out.parent.mkdir(exist_ok=True)
 files = ['clutchscope-tournament-planner.php', 'uninstall.php', 'readme.txt', 'LICENSE', 'assets/widget.js', 'assets/widget.css']
 with ZipFile(out, 'w', ZIP_DEFLATED) as archive:

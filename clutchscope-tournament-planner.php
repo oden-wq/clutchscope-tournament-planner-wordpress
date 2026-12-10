@@ -3,7 +3,7 @@
  * Plugin Name: ClutchScope Tournament Planner
  * Plugin URI: https://github.com/oden-wq/clutchscope-tournament-planner-wordpress
  * Description: Generate round-robin pairings for 2–32 teams, with byes and an optional reversed second leg.
- * Version: 1.0.2
+ * Version: 1.0.3
  * Requires at least: 6.5
  * Requires PHP: 7.4
  * Author: WebFinance
@@ -21,8 +21,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 /** Register the local widget assets. */
 function clutchscope_tournament_planner_register_assets() {
-	wp_register_style( 'clutchscope-tournament-planner', plugins_url( 'assets/widget.css', __FILE__ ), array(), '1.0.2' );
-	wp_register_script( 'clutchscope-tournament-planner', plugins_url( 'assets/widget.js', __FILE__ ), array(), '1.0.2', true );
+	wp_register_style( 'clutchscope-tournament-planner', plugins_url( 'assets/widget.css', __FILE__ ), array(), '1.0.3' );
+	wp_register_script( 'clutchscope-tournament-planner', plugins_url( 'assets/widget.js', __FILE__ ), array(), '1.0.3', true );
 }
 add_action( 'wp_enqueue_scripts', 'clutchscope_tournament_planner_register_assets' );
 
